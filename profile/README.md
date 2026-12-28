@@ -9,6 +9,7 @@ A research-focused lab exploring offensive security, exploit analysis, system in
 - [MALFORGE](https://github.com/CyberForgeEx-Labs/MALFORGE) — Windows API research and implementations.
 - [BlackHatOps](https://github.com/CyberForgeEx-Labs/BlackHatOps) — C-based offensive security experiments.
 - [ASM-Scratchpad](https://github.com/CyberForgeEx-Labs/ASM-Scratchpad) — Assembly, memory, and system-level programming.
+- [Ntatlas](https://github.com/CyberForgeEx-Labs/NtAtlas) — Undocumented Windows Curated APIs.
 
 ## Disclaimer
 
